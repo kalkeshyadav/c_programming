@@ -5,7 +5,7 @@ int main()
     scanf("%d",&n);
     for(i=0;i<31;i++)
     {
-        if((n>>i)&1){
+        if(n>>i){
             printf("lowest:%d",i);
             break;
         }

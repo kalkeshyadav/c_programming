@@ -1,16 +1,7 @@
-#include<stdio.h>
-int sum()
-{
-    int a,b,c;
-    scanf("%d%d",&a,&b);
-    c=a+b;
-    printf("%d",c);
-}
-void hello(){
-    printf("hellooo");
-}
+#include <stdio.h>
 int main()
 {
-    sum();
-    hello();
+    int *p,a=20;
+    p=&a;
+    printf("%d",*p);
 }

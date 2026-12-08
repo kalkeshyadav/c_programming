@@ -12,3 +12,4 @@ int main()
     {printf("LSB is set\n");}else{printf("LSB is not set\n");}
     printf("%d",~n); 
 }
+ 
